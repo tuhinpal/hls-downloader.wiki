@@ -1,4 +1,4 @@
-# Excited to ship version 0.1.0
+# What's new
 
 - Improved concurrency control
 - Efficient process cleanup and better ram management
